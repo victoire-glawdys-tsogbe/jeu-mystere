@@ -1,10 +1,10 @@
-# 🎯 Jeu du nombre mystère
+# Jeu du nombre mystère
 
 Petit jeu en console écrit en **Java** : l'ordinateur choisit un nombre au hasard entre 1 et 100, et le joueur doit le deviner. À chaque proposition, le programme indique si le nombre est trop petit ou trop grand.
 
 C'est mon premier projet en Java, réalisé pour pratiquer les bases du langage.
 
-## ✨ Fonctionnalités
+## Fonctionnalités
 
 - Nombre mystère tiré au hasard entre 1 et 100
 - Indices « Trop petit ! » / « Trop grand ! »
@@ -12,14 +12,14 @@ C'est mon premier projet en Java, réalisé pour pratiquer les bases du langage.
 - Vérification de la saisie (le programme ne plante pas si on tape une lettre)
 - Possibilité de rejouer
 
-## 🧠 Ce que j'ai appris
+## Ce que j'ai appris
 
 - Lire une saisie clavier avec `Scanner`
 - Générer un nombre aléatoire avec `Math.random()`
 - Utiliser les boucles `while` et les conditions `if / else`
 - Découper le code en méthodes et utiliser des constantes
 
-## ▶️ Lancer le jeu
+## Lancer le jeu
 
 Il faut avoir **Java** installé (version 11 ou plus).
 
@@ -27,7 +27,7 @@ Il faut avoir **Java** installé (version 11 ou plus).
 java NombreMystere.java
 ```
 
-## 📸 Aperçu
+## Aperçu
 
 ```
 Bienvenue dans le jeu du nombre mystère !
